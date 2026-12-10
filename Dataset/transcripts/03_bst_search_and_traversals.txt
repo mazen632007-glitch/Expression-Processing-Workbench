@@ -1,0 +1,127 @@
+
+========================================
+=== Expression Processing Workbench ===
+Records: 0 | Waiting: 0
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 1
+========================================
+ID (press Enter for automatic): 50
+Infix (single-digit operands, spaces allowed): 1+1
+Added (ID: 50)
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 1 | Waiting: 1
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 1
+========================================
+ID (press Enter for automatic): 30
+Infix (single-digit operands, spaces allowed): 1+1
+Added (ID: 30)
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 2 | Waiting: 2
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 1
+========================================
+ID (press Enter for automatic): 70
+Infix (single-digit operands, spaces allowed): 1+1
+Added (ID: 70)
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 3 | Waiting: 3
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 1
+========================================
+ID (press Enter for automatic): 20
+Infix (single-digit operands, spaces allowed): 1+1
+Added (ID: 20)
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 4 | Waiting: 4
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 8
+========================================
+ID 20 | 1+1 | Pending
+ID 30 | 1+1 | Pending
+ID 50 | 1+1 | Pending
+ID 70 | 1+1 | Pending
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 4 | Waiting: 4
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 9
+========================================
+ID 50 | 1+1 | Pending
+ID 30 | 1+1 | Pending
+ID 20 | 1+1 | Pending
+ID 70 | 1+1 | Pending
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 4 | Waiting: 4
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 3
+========================================
+ID: 70
+ID 70 | 1+1 | Pending
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 4 | Waiting: 4
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 0
+========================================
+========================================
+Goodbye
