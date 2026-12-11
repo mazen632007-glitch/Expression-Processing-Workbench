@@ -18,11 +18,10 @@ A C++ console application for entering arithmetic expressions, processing them i
 
 ## Open and build in Visual Studio
 
-1. Extract the project folder from the ZIP.
-2. Open `ExpressionWorkbench.sln` (or `ExpressionWorkbench.vcxproj`) in Visual Studio.
-3. Use the **x64** platform and **Debug** configuration.
-4. Build with **Build → Build Solution** or `Ctrl + Shift + B`.
-5. Run with `Ctrl + F5` (Start Without Debugging).
+1. Open `ExpressionWorkbench.sln` (or `ExpressionWorkbench.vcxproj`) in Visual Studio.
+2. Use the **x64** platform and **Debug** configuration.
+3. Build with **Build → Build Solution** or `Ctrl + Shift + B`.
+4. Run with `Ctrl + F5` (Start Without Debugging).
 
 The project file is configured for the **v145** C++ toolset. Install the matching Visual Studio C++ desktop development workload/toolset if Visual Studio reports that the platform toolset is missing. The project is a console application; a console window is expected.
 
