@@ -75,7 +75,6 @@ The C++ runner executes the 53 console-driven test cases and writes results to `
 ## Project materials
 
 - `report/Project_Report.pdf` — report organized in the six sections required by the CS212 project guide.
-- `report/Project_Documentation.md` — implementation-accurate technical documentation.
 - `Tests/` — C++ automated test runner, test inputs, test results, and testing report.
 - `Screenshots/` — current execution captures from the current source build.
 - `Dataset/` — sample inputs, expected walkthrough material, and execution transcripts.
