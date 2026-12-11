@@ -75,7 +75,7 @@ The C++ runner executes the 53 console-driven test cases and writes results to `
 
 ## Project materials
 
-- `report/Project_Report.pdf` — report organized in the ten sections required by the CS212 project guide.
+- `report/Project_Report.pdf` — report organized in the sex sections required by the CS212 project guide.
 - `report/Project_Documentation.md` — implementation-accurate technical documentation.
 - `Tests/` — C++ automated test runner, test inputs, test results, and testing report.
 - `Screenshots/` — current execution captures from the current source build.
@@ -83,6 +83,4 @@ The C++ runner executes the 53 console-driven test cases and writes results to `
 - `Individual_Submissions/` — individual text-file templates; each student must add the final shared project URL before uploading to eLearning. The registered practical section (6847, 7238) and Team Number (84) are prefilled.
 - `Reference/ExpressionWorkbench_TeamCode.cpp` — separate reference source copy; it is not included in the Visual Studio build. The canonical build source is under `Source_Code/`.
 
-## Before submission
 
-Verify that the registered practical sections (6847, 7238) are correct for all six members; verify actual team contributions; add the final shared GitHub/OneDrive URL to each individual submission text file; and test the repository link from a private/incognito browser session. Each student must submit their own link `.txt` file through their own eLearning account.
