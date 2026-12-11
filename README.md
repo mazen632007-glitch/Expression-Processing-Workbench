@@ -80,7 +80,4 @@ The C++ runner executes the 53 console-driven test cases and writes results to `
 - `Tests/` — C++ automated test runner, test inputs, test results, and testing report.
 - `Screenshots/` — current execution captures from the current source build.
 - `Dataset/` — sample inputs, expected walkthrough material, and execution transcripts.
-- `Individual_Submissions/` — individual text-file templates; each student must add the final shared project URL before uploading to eLearning. The registered practical section (6847, 7238) and Team Number (84) are prefilled.
-- `Reference/ExpressionWorkbench_TeamCode.cpp` — separate reference source copy; it is not included in the Visual Studio build. The canonical build source is under `Source_Code/`.
-
 
