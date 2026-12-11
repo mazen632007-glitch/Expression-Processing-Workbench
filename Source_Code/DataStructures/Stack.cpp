@@ -87,7 +87,7 @@ int topNum() {
 void clearNumStack() {
     numTop = -1;
 }
-
+// Runs this part on its own (see RUN in main.cpp)
 void testStack() {
     cout << "--- Stack test (LIFO) ---\n";
     clearOpStack();
