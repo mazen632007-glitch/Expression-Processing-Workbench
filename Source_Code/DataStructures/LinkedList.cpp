@@ -98,7 +98,7 @@ void clearHistory() {
     }
     historyCount = 0;
 }
-
+// Runs this part on its own (see RUN in main.cpp)
 void testLinkedList() {
     cout << "--- Linked List test ---\n";
     insertHistory(1, "1+2", "", 0);
