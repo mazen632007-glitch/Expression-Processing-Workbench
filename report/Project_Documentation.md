@@ -31,7 +31,7 @@ ExpressionWorkbench/
 │   └── UI/
 │       └── CLI.h / CLI.cpp
 ├── Tests/
-│   ├── run_tests.py
+│   ├── run_tests.cpp
 │   ├── test_cases/ (T01–T53)
 │   └── test_results.md
 ├── Dataset/
@@ -140,7 +140,7 @@ Option 11 gathers only records with status `Done`, sorts their integer results i
 | `BST.h/.cpp` | ID-based BST indexing the linked-list records. |
 | `Evaluator.h/.cpp` | Infix validation, infix-to-postfix conversion, integer postfix evaluation. |
 | `CLI.h/.cpp` | Console menu, validation, CRUD, integration, sorting and searching. |
-| `Tests/run_tests.py` | Drives the executable with scripted console input and checks expected output fragments. |
+| `Tests/run_tests.cpp` | Runs the 53 scripted console test cases against the built executable and records the results. |
 
 ## 7. Validation and error cases
 
@@ -167,4 +167,4 @@ Let n be the number of history records, q the pending queue size, h the BST heig
 
 ## 9. Verification status
 
-The source files were compiled with a C++ compiler and the included `Tests/run_tests.py` runner was executed against that build. The current suite contains 53 console-driven test cases; **53/53 passed** in the verification run. The runner checks for expected output fragments in order. The Visual Studio solution and project files are included, but the report does not claim that a Visual Studio IDE build was performed in this environment.
+The project includes a C++ test runner with 53 console-driven test cases. Compile and execute it against the locally built application using the commands in the main README. The runner records the current outcome in `Tests/test_results.md`; the result should be taken from that generated file for the build being evaluated. The Visual Studio solution and project files are included.

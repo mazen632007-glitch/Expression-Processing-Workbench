@@ -2,6 +2,20 @@
 
 A C++ console application for entering arithmetic expressions, processing them in FIFO order, retaining expression records, and searching/traversing the record index.
 
+## Team
+
+| # | Name | University ID |
+|---:|---|---:|
+| 1 | Mazen Khaled Abdelkader | 200068546 |
+| 2 | Mirai Magdi Michael | 200069218 |
+| 3 | Malak Ashraf Ahmed | 200085284 |
+| 4 | Mohamed Hawary Abdelmaboud | 200069139 |
+| 5 | Farouk Mohamed Farouk | 200080970 |
+| 6 | Mohamed Ashraf Hasan | 200083230 |
+
+**Registered practical sections:** 6847, 7238  
+**Team Number:** 84
+
 ## Open and build in Visual Studio
 
 1. Extract the project folder from the ZIP.
@@ -21,7 +35,18 @@ The project file is configured for the **v145** C++ toolset. Install the matchin
 
 ## Menu
 
-`1` Add expression · `2` Process next · `3` Search BST · `4` Update · `5` Delete · `6` History · `7` Queue · `8` Inorder · `9` Preorder · `10` Linear search · `11` Sort + binary search · `0` Exit.
+- `1` — Add expression
+- `2` — Process next
+- `3` — Search BST
+- `4` — Update
+- `5` — Delete
+- `6` — History
+- `7` — Queue
+- `8` — Inorder traversal
+- `9` — Preorder traversal
+- `10` — Linear search
+- `11` — Sort + binary search
+- `0` — Exit
 
 ## Supported expressions and limitations
 
@@ -34,19 +59,25 @@ The project file is configured for the **v145** C++ toolset. Install the matchin
 
 ## Run the automated tests
 
-Build the app first, then from the project root run:
+Build the app first. Then open a **Developer Command Prompt for Visual Studio** in the project root and compile the C++ test runner:
 
 ```powershell
-python Tests\run_tests.py Build\x64\Debug\ExpressionWorkbench.exe
+cl /std:c++17 /EHsc Tests\run_tests.cpp /Fe:Tests\run_tests.exe
 ```
 
-The suite contains 53 console-driven test cases and writes detailed results to `Tests/test_results.md`.
+Run the test runner:
+
+```powershell
+Tests\run_tests.exe Build\x64\Debug\ExpressionWorkbench.exe
+```
+
+The C++ runner executes the 53 console-driven test cases and writes results to `Tests/test_results.md`. No Python installation is required.
 
 ## Project materials
 
 - `report/Project_Report.pdf` — report organized in the ten sections required by the CS212 project guide.
 - `report/Project_Documentation.md` — implementation-accurate technical documentation.
-- `Tests/` — test inputs, runner, test results, and testing report.
+- `Tests/` — C++ automated test runner, test inputs, test results, and testing report.
 - `Screenshots/` — current execution captures from the current source build.
 - `Dataset/` — sample inputs, expected walkthrough material, and execution transcripts.
 - `Individual_Submissions/` — individual text-file templates; each student must add the final shared project URL before uploading to eLearning. The registered practical section (6847, 7238) and Team Number (84) are prefilled.
@@ -54,4 +85,4 @@ The suite contains 53 console-driven test cases and writes detailed results to `
 
 ## Before submission
 
-Verify that 6847, 7238 represent the practical-section registration shared by all six members; verify actual team contributions; add the final shared GitHub/OneDrive URL to each individual submission text file; and test the repository link from a private/incognito browser session. Each student must submit their own link `.txt` file through their own eLearning account.
+Verify that the registered practical sections (6847, 7238) are correct for all six members; verify actual team contributions; add the final shared GitHub/OneDrive URL to each individual submission text file; and test the repository link from a private/incognito browser session. Each student must submit their own link `.txt` file through their own eLearning account.
