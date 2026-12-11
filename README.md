@@ -8,8 +8,8 @@ A C++ console application for entering arithmetic expressions, processing them i
 |---:|---|---:|
 | 1 | Mazen Khaled Abdelkader | 200068546 |
 | 2 | Mirai Magdi Michael | 200069218 |
-| 3 | Malak Ashraf Ahmed | 200085284 |
-| 4 | Mohamed Hawary Abdelmaboud | 200069139 |
+| 3 | Mohamed Hawary Abdelmaboud | 200069139 |
+| 4 | Malak Ashraf Ahmed | 200085284 |
 | 5 | Farouk Mohamed Farouk | 200080970 |
 | 6 | Mohamed Ashraf Hasan | 200083230 |
 
