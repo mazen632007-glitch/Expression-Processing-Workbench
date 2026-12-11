@@ -13,7 +13,7 @@ A C++ console application for entering arithmetic expressions, processing them i
 | 5 | Farouk Mohamed Farouk | 200080970 |
 | 6 | Mohamed Ashraf Hasan | 200083230 |
 
-**Registered practical sections:** 6847, 7238  
+**Registered practical sections:** 7234, 7238  
 **Team Number:** 84
 
 ## Open and build in Visual Studio
