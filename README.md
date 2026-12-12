@@ -1,55 +1,87 @@
-# Expression Processing Workbench
+# Expression Processing Workbench â€” CS212 Project Idea 84
 
-**CS212 — Data Structures | Project Idea 84**
+A C++ console application for entering arithmetic expressions, processing them in FIFO order, retaining expression records, and searching/traversing the record index.
 
-A menu-driven C++ console application for managing arithmetic expressions. Expressions are added to a waiting queue, converted from infix to postfix using a stack, evaluated, retained in an expression-history linked list, and indexed by ID in a binary search tree.
+## Team
 
-## Data structures
+| # | Name | University ID |
+|---:|---|---:|
+| 1 | Mazen Khaled Abdelkader | 200068546 |
+| 2 | Mirai Magdi Michael | 200069218 |
+| 3 | Malak Ashraf Ahmed | 200085284 |
+| 4 | Mohamed Hawary Abdelmaboud | 200069139 |
+| 5 | Farouk Mohamed Farouk | 200080970 |
+| 6 | Mohamed Ashraf Hasan | 200083230 |
 
-- **Stack:** used during infix-to-postfix conversion and postfix evaluation.
-- **Queue:** keeps expressions waiting to be processed in FIFO order.
-- **Linked List:** stores the expression history and supports record operations.
-- **Binary Search Tree (BST):** indexes expression records by ID and supports search and traversals.
+**Registered practical sections:** 7234, 7238  
+**Team Number:** 84
 
-The application also demonstrates linear search, insertion sort, and binary search, as described in the project report.
+## Open and build in Visual Studio
 
-## Build and run
+1. Extract the project folder from the ZIP.
+2. Open `ExpressionWorkbench.sln` (or `ExpressionWorkbench.vcxproj`) in Visual Studio.
+3. Use the **x64** platform and **Debug** configuration.
+4. Build with **Build â†’ Build Solution** or `Ctrl + Shift + B`.
+5. Run with `Ctrl + F5` (Start Without Debugging).
 
-**Requirements:** Windows and Microsoft Visual Studio with the C++ desktop development workload and the `v145` platform toolset used by the project. The project uses C++17.
+The project file is configured for the **v145** C++ toolset. Install the matching Visual Studio C++ desktop development workload/toolset if Visual Studio reports that the platform toolset is missing. The project is a console application; a console window is expected.
 
-1. Extract the project folder.
-2. Open `ExpressionWorkbench.sln` in Visual Studio.
-3. Select the `x64` platform and `Debug` configuration.
-4. Select **Build → Build Solution** (or press `Ctrl+Shift+B`).
-5. Run using **Debug → Start Without Debugging** (or press `Ctrl+F5`).
+## Source code layout
 
-The Debug executable is generated at `Build\x64\Debug\ExpressionWorkbench.exe`.
+- `Source_Code/main.cpp` â€” program entry point.
+- `Source_Code/DataStructures/` â€” manual fixed-array Stack, circular Queue, singly Linked List, and pointer-based BST implementations.
+- `Source_Code/Logic/` â€” infix validation, infix-to-postfix conversion, and integer postfix evaluation.
+- `Source_Code/UI/` â€” menu, record operations, structure integration, insertion sort, and binary search.
+
+## Menu
+
+- `1` â€” Add expression
+- `2` â€” Process next
+- `3` â€” Search BST
+- `4` â€” Update
+- `5` â€” Delete
+- `6` â€” History
+- `7` â€” Queue
+- `8` â€” Inorder traversal
+- `9` â€” Preorder traversal
+- `10` â€” Linear search
+- `11` â€” Sort + binary search
+- `0` â€” Exit
+
+## Supported expressions and limitations
+
+- Single-digit operands (`0`â€“`9`), parentheses, spaces, and operators `+`, `-`, `*`, `/`.
+- Integer results only. Integer division truncates (for example, `5/2` gives `2`).
+- No multi-digit operands, decimal values, unary operators, or exponentiation.
+- Maximum of 100 records and fixed stack/queue capacities of 100.
+- Records are stored in memory only and are cleared when the app exits.
+- The BST is not self-balancing; its worst-case operations are O(n).
 
 ## Run the automated tests
 
-Build the application first. Then open a **Developer Command Prompt for Visual Studio** in the project root (the folder containing `ExpressionWorkbench.sln`) and run:
+Build the app first. Then open a **Developer Command Prompt for Visual Studio** in the project root and compile the C++ test runner:
 
 ```powershell
 cl /std:c++17 /EHsc Tests\run_tests.cpp /Fe:Tests\run_tests.exe
+```
+
+Run the test runner:
+
+```powershell
 Tests\run_tests.exe Build\x64\Debug\ExpressionWorkbench.exe
 ```
 
-The included C++ test runner runs the 53 scripted test cases. The recorded results are in `Tests/test_results.md`, and the test summary is in `Tests/Testing_Report_Final.pdf`.
+The C++ runner executes the 53 console-driven test cases and writes results to `Tests/test_results.md`. No Python installation is required.
 
-## Supported expression scope
+## Project materials
 
-- Single-digit operands (`0`–`9`), parentheses, spaces, and the operators `+`, `-`, `*`, and `/`.
-- Results use integer arithmetic; for example, `5/2` evaluates to `2`.
-- Multi-digit operands, decimal values, unary operators, and exponentiation are outside the current implementation.
-- The fixed data structures support up to 100 records.
-- Records are kept in memory while the program is running.
+- `report/Project_Report.pdf` â€” report organized in the ten sections required by the CS212 project guide.
+- `report/Project_Documentation.md` â€” implementation-accurate technical documentation.
+- `Tests/` â€” C++ automated test runner, test inputs, test results, and testing report.
+- `Screenshots/` â€” current execution captures from the current source build.
+- `Dataset/` â€” sample inputs, expected walkthrough material, and execution transcripts.
+- `Individual_Submissions/` â€” individual text-file templates; each student must add the final shared project URL before uploading to eLearning. The registered practical section (6847, 7238) and Team Number (84) are prefilled.
+- `Reference/ExpressionWorkbench_TeamCode.cpp` â€” separate reference source copy; it is not included in the Visual Studio build. The canonical build source is under `Source_Code/`.
 
-## Project files
 
-- `Source_Code/` — C++ source and header files.
-- `report/Project_Report_Updated.pdf` — project report.
-- `Screenshots/` — application execution screenshots.
-- `Tests/` — test runner, test cases, and test evidence.
-- `Dataset/` — sample expressions and execution transcripts.
-- `Individual_Submissions/` — individual text files containing the shared project link.
-- `ExpressionWorkbench.sln` and `ExpressionWorkbench.vcxproj` — Visual Studio solution and project files.
+
