@@ -1,0 +1,59 @@
+
+========================================
+=== Expression Processing Workbench ===
+Records: 0 | Waiting: 0
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 1
+========================================
+ID (press Enter for automatic): 7
+Infix (single-digit operands, spaces allowed): 3+4
+Added (ID: 7)
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 1 | Waiting: 1
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 6
+========================================
+ID 7 | 3+4 | Pending
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 1 | Waiting: 1
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 10
+========================================
+ID: 7
+ID 7 | 3+4 | Pending
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 1 | Waiting: 1
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 0
+========================================
+========================================
+Goodbye
