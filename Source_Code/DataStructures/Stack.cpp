@@ -1,6 +1,6 @@
 #include "Stack.h"
 
-// ----- operator stack -----
+
 char opStack[STACK_SIZE];
 int opTop = -1;
 
@@ -45,7 +45,7 @@ void clearOpStack() {
     opTop = -1;
 }
 
-// ----- operand stack -----
+
 int numStack[STACK_SIZE];
 int numTop = -1;
 
@@ -90,7 +90,7 @@ void clearNumStack() {
     numTop = -1;
 }
 
-// Runs this part on its own (see RUN in main.cpp)
+
 void testStack() {
     cout << "--- Stack test (LIFO) ---\n";
     clearOpStack();

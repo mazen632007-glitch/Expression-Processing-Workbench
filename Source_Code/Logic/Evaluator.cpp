@@ -6,7 +6,7 @@ int precedence(char op) {
     return 0;
 }
 
-// Single-digit operands, + - * / and ( ). Spaces are removed before this check.
+
 bool isValidInfix(string infix) {
     if (infix.length() == 0 || infix.length() > STACK_SIZE)
         return false;
@@ -35,7 +35,7 @@ bool isValidInfix(string infix) {
     return !needNumber && isOpEmpty();
 }
 
-// showSteps = true prints every push and pop
+
 string infixToPostfix(string infix, bool showSteps) {
     string postfix = "";
     clearOpStack();
@@ -55,10 +55,10 @@ string infixToPostfix(string infix, bool showSteps) {
                 postfix += topOp();
                 popOp();
             }
-            popOp(); // remove '('
+            popOp(); 
             if (showSteps) cout << "pop ( | size " << opSize() << endl;
         }
-        else { // operator
+        else { 
             while (!isOpEmpty() && precedence(topOp()) >= precedence(c)) {
                 if (showSteps) cout << "pop " << topOp() << " | size " << opSize() - 1 << endl;
                 postfix += topOp();
@@ -77,14 +77,14 @@ string infixToPostfix(string infix, bool showSteps) {
     return postfix;
 }
 
-// Returns false on division by zero or a result too large for int
+
 bool evaluatePostfix(string postfix, int &result) {
     clearNumStack();
 
     for (int i = 0; i < (int)postfix.length(); i++) {
         char c = postfix[i];
         if (isdigit(c)) {
-            pushNum(c - '0'); // convert char to int
+            pushNum(c - '0'); 
         } else {
             long long b = topNum(); popNum();
             long long a = topNum(); popNum();
@@ -109,7 +109,7 @@ bool evaluatePostfix(string postfix, int &result) {
     return true;
 }
 
-// Runs this part on its own (see RUN in main.cpp)
+
 void testEvaluator() {
     cout << "--- Evaluator test ---\n";
     string infix = "(2+3)*4";

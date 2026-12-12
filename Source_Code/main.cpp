@@ -1,9 +1,9 @@
 #include "CLI.h"
 #include "Stack.h"
 
-// Change this number to choose what to run:
-// 0 = full project   1 = Stack   2 = Queue
-// 3 = Linked List    4 = BST     5 = Evaluator
+
+
+
 const int RUN = 0;
 
 int main() {

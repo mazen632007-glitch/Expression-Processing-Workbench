@@ -6,7 +6,7 @@
 #include <cctype>
 using namespace std;
 
-// Array stacks (Lab 2). One for operators (char), one for operands (int).
+
 const int STACK_SIZE = 100;
 
 bool isOpEmpty();

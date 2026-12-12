@@ -10,7 +10,7 @@
 #include "Evaluator.h"
 using namespace std;
 
-// Maximum number of records the system accepts (fixed arrays, as in Lab 3)
+
 const int MAX_RECORDS = 100;
 
 const string LINE = "========================================";

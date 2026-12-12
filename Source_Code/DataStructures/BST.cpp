@@ -136,7 +136,7 @@ void showPreorder() {
         preorderTree(treeRoot);
 }
 
-// Runs this part on its own (see RUN in main.cpp)
+
 void testBST() {
     cout << "--- BST test ---\n";
     int ids[5] = {50, 30, 70, 20, 40};

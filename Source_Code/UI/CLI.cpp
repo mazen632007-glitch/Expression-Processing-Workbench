@@ -14,8 +14,8 @@ int toNumber(string text) {
     return number;
 }
 
-// Same as toNumber but accepts a leading '-' (results can be negative).
-// Returns false when the text is not a valid integer.
+
+
 bool toSignedNumber(string text, int &value) {
     if (text.length() == 0 || text.length() > 11)
         return false;
@@ -29,7 +29,7 @@ bool toSignedNumber(string text, int &value) {
             return false;
     }
 
-    long long number = 0; // long long so 10-digit results like 1937102445 fit
+    long long number = 0; 
     for (int i = start; i < (int)text.length(); i++) {
         if (!isdigit(text[i]))
             return false;
@@ -41,7 +41,7 @@ bool toSignedNumber(string text, int &value) {
     return true;
 }
 
-// Remove spaces and tabs so "3 + 4" is accepted like "3+4"
+
 string removeSpaces(string text) {
     string clean = "";
     for (int i = 0; i < (int)text.length(); i++)
@@ -193,7 +193,7 @@ void handleLinearSearch(int id) {
         printRecord(p);
 }
 
-// Insertion sort of the evaluated results, then binary search on the sorted array
+
 void handleSortAndSearch() {
     int count = 0;
     for (HistoryNode *t = historyHead; t != NULL; t = t->next)
@@ -216,7 +216,7 @@ void handleSortAndSearch() {
         }
     }
 
-    // insertion sort (ascending by result), IDs move together with results
+    
     for (int i = 1; i < count; i++) {
         int keyResult = results[i];
         int keyId = ids[i];
@@ -270,8 +270,8 @@ void handleSortAndSearch() {
     }
 }
 
-// getline is used for all input so wrong input (letters, spaces, empty line)
-// never breaks the menu the way cin >> would.
+
+
 void runMenu() {
     string input;
     int choice, id = 0;

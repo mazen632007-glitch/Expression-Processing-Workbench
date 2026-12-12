@@ -28,7 +28,7 @@ void enqueueID(int id) {
     queueArr[rear] = id;
 }
 
-// Returns -1 if the queue is empty
+
 int frontID() {
     if (isQueueEmpty())
         return -1;
@@ -47,7 +47,7 @@ int dequeueID() {
     return id;
 }
 
-// Rotate the whole queue and keep every ID except the deleted one
+
 void removeFromQueue(int id) {
     int count = queueSize();
     for (int i = 0; i < count; i++) {
@@ -70,7 +70,7 @@ void displayQueue() {
     cout << queueArr[rear] << endl;
 }
 
-// Runs this part on its own (see RUN in main.cpp)
+
 void testQueue() {
     cout << "--- Queue test (FIFO) ---\n";
     enqueueID(10);
