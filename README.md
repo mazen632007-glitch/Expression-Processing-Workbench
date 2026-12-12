@@ -1,4 +1,4 @@
-# Expression Processing Workbench â€” CS212 Project Idea 84
+# Expression Processing Workbench - CS212 Project Idea 84
 
 A C++ console application for entering arithmetic expressions, processing them in FIFO order, retaining expression records, and searching/traversing the record index.
 
@@ -17,14 +17,21 @@ A C++ console application for entering arithmetic expressions, processing them i
 **Team Number:** 84
 
 ## Open and build in Visual Studio
-
-1. Extract the project folder from the ZIP.
-2. Open `ExpressionWorkbench.sln` (or `ExpressionWorkbench.vcxproj`) in Visual Studio.
-3. Use the **x64** platform and **Debug** configuration.
-4. Build with **Build â†’ Build Solution** or `Ctrl + Shift + B`.
-5. Run with `Ctrl + F5` (Start Without Debugging).
+1. Open `ExpressionWorkbench.sln` (or `ExpressionWorkbench.vcxproj`) in Visual Studio.
+2. Use the **x64** platform and **Debug** configuration.
+3. Build with **Build -> Build Solution** or `Ctrl + Shift + B`.
+4. Run with `Ctrl + F5` (Start Without Debugging).
 
 The project file is configured for the **v145** C++ toolset. Install the matching Visual Studio C++ desktop development workload/toolset if Visual Studio reports that the platform toolset is missing. The project is a console application; a console window is expected.
+
+## Build without Visual Studio (optional, GCC/Clang)
+
+```bash
+g++ -std=c++17 -I Source_Code/DataStructures -I Source_Code/Logic -I Source_Code/UI \
+    Source_Code/main.cpp Source_Code/DataStructures/*.cpp Source_Code/Logic/*.cpp Source_Code/UI/*.cpp \
+    -o ExpressionWorkbench
+./ExpressionWorkbench
+```
 
 ## Source code layout
 
@@ -50,7 +57,7 @@ The project file is configured for the **v145** C++ toolset. Install the matchin
 
 ## Supported expressions and limitations
 
-- Single-digit operands (`0`â€“`9`), parentheses, spaces, and operators `+`, `-`, `*`, `/`.
+- Single-digit operands (`0`-`9`), parentheses, spaces, and operators `+`, `-`, `*`, `/`.
 - Integer results only. Integer division truncates (for example, `5/2` gives `2`).
 - No multi-digit operands, decimal values, unary operators, or exponentiation.
 - Maximum of 100 records and fixed stack/queue capacities of 100.
@@ -71,15 +78,12 @@ Run the test runner:
 Tests\run_tests.exe Build\x64\Debug\ExpressionWorkbench.exe
 ```
 
-The C++ runner executes the 53 console-driven test cases and writes results to `Tests/test_results.md`
+The C++ runner executes the 53 console-driven test cases and writes results to `Tests/test_results.md`.
 
 ## Project materials
 
-- `report/Project_Report.pdf` â€” report organized in the ten sections required by the CS212 project guide.
-- `Tests/` â€” C++ automated test runner, test inputs, test results, and testing report.
-- `Screenshots/` â€” current execution captures from the current source build.
-- `Dataset/` â€” sample inputs, expected walkthrough material, and execution transcripts.
-- `Reference/ExpressionWorkbench_TeamCode.cpp` â€” separate reference source copy; it is not included in the Visual Studio build. The canonical build source is under `Source_Code/`.
-
-
-
+- `report/Project_Report_Updated.pdf` - report organized in the ten sections required by the CS212 project guide.
+- `Tests/` - C++ automated test runner, test inputs, test results, and testing report.
+- `Screenshots/` - console execution captures.
+- `Dataset/` - sample inputs, expected walkthrough material, and execution transcripts.
+- `full project/ExpressionWorkbench_TeamCode.cpp` - separate reference source copy; it is not included in the Visual Studio build. The canonical build source is under `Source_Code/`.
