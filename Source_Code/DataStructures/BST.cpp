@@ -136,7 +136,6 @@ void showPreorder() {
         preorderTree(treeRoot);
 }
 
-
 void testBST() {
     cout << "--- BST test ---\n";
     int ids[5] = {50, 30, 70, 20, 40};

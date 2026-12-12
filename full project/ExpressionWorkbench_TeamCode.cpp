@@ -3,7 +3,6 @@
 #include <cctype>
 using namespace std;
 
-
 struct HistoryNode {
     int id;
     string infix;
@@ -111,7 +110,6 @@ void clearHistory() {
     }
     historyCount = 0;
 }
-
 
 struct TreeNode {
     int id;
@@ -256,7 +254,6 @@ void showPreorder() {
         preorderTree(treeRoot);
 }
 
-
 const int n = 100;
 int queueArr[n];
 int front = -1, rear = -1;
@@ -286,7 +283,6 @@ void enqueueID(int id) {
     queueArr[rear] = id;
 }
 
-
 int frontID() {
     if (isQueueEmpty())
         return -1;
@@ -304,7 +300,6 @@ int dequeueID() {
         front = (front + 1) % n;
     return id;
 }
-
 
 void removeFromQueue(int id) {
     int count = queueSize();
@@ -328,10 +323,7 @@ void displayQueue() {
     cout << queueArr[rear] << endl;
 }
 
-
-
 const int STACK_SIZE = 100;
-
 
 char opStack[STACK_SIZE];
 int opTop = -1;
@@ -377,7 +369,6 @@ void clearOpStack() {
     opTop = -1;
 }
 
-
 int numStack[STACK_SIZE];
 int numTop = -1;
 
@@ -422,13 +413,11 @@ void clearNumStack() {
     numTop = -1;
 }
 
-
 int precedence(char op) {
     if (op == '+' || op == '-') return 1;
     if (op == '*' || op == '/') return 2;
     return 0;
 }
-
 
 bool isValidInfix(string infix) {
     if (infix.length() == 0 || infix.length() > STACK_SIZE)
@@ -459,7 +448,6 @@ bool isValidInfix(string infix) {
     return !needNumber && isOpEmpty();
 }
 
-
 string infixToPostfix(string infix, bool showSteps) {
     string postfix = "";
     clearOpStack();
@@ -479,10 +467,10 @@ string infixToPostfix(string infix, bool showSteps) {
                 postfix += topOp();
                 popOp();
             }
-            popOp(); 
+            popOp();
             if (showSteps) cout << "pop ( | size " << opSize() << endl;
         }
-        else { 
+        else {
             while (!isOpEmpty() && precedence(topOp()) >= precedence(c)) {
                 if (showSteps) cout << "pop " << topOp() << " | size " << opSize() - 1 << endl;
                 postfix += topOp();
@@ -501,14 +489,13 @@ string infixToPostfix(string infix, bool showSteps) {
     return postfix;
 }
 
-
 bool evaluatePostfix(string postfix, int& result) {
     clearNumStack();
 
     for (int i = 0; i < (int)postfix.length(); i++) {
         char c = postfix[i];
         if (isdigit(c)) {
-            pushNum(c - '0'); 
+            pushNum(c - '0');
         }
         else {
             long long b = topNum(); popNum();
@@ -534,8 +521,6 @@ bool evaluatePostfix(string postfix, int& result) {
     return true;
 }
 
-
-
 const int MAX_RECORDS = 100;
 
 int currentId = 0;
@@ -554,8 +539,6 @@ int toNumber(string text) {
     return number;
 }
 
-
-
 bool toSignedNumber(string text, int& value) {
     if (text.length() == 0 || text.length() > 11)
         return false;
@@ -569,7 +552,7 @@ bool toSignedNumber(string text, int& value) {
             return false;
     }
 
-    long long number = 0; 
+    long long number = 0;
     for (int i = start; i < (int)text.length(); i++) {
         if (!isdigit(text[i]))
             return false;
@@ -580,7 +563,6 @@ bool toSignedNumber(string text, int& value) {
     value = negative ? -(int)number : (int)number;
     return true;
 }
-
 
 string removeSpaces(string text) {
     string clean = "";
@@ -734,7 +716,6 @@ void handleLinearSearch(int id) {
         printRecord(p);
 }
 
-
 void handleSortAndSearch() {
     int count = 0;
     for (HistoryNode* t = historyHead; t != NULL; t = t->next)
@@ -757,7 +738,6 @@ void handleSortAndSearch() {
         }
     }
 
-    
     for (int i = 1; i < count; i++) {
         int keyResult = results[i];
         int keyId = ids[i];
@@ -811,8 +791,6 @@ void handleSortAndSearch() {
             cout << "ID " << ids[i] << " -> " << results[i] << endl;
     }
 }
-
-
 
 void runMenu() {
     string input;

@@ -6,10 +6,6 @@
 #include <cctype>
 using namespace std;
 
-<<<<<<< HEAD
-
-=======
->>>>>>> cca355a1a7b3006694953ea9bc77c1c24f4e5735
 const int STACK_SIZE = 100;
 
 bool isOpEmpty();

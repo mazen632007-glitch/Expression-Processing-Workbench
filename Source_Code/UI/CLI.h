@@ -10,7 +10,6 @@
 #include "Evaluator.h"
 using namespace std;
 
-
 const int MAX_RECORDS = 100;
 
 const string LINE = "========================================";

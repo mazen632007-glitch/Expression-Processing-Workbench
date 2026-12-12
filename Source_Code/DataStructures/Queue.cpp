@@ -28,7 +28,6 @@ void enqueueID(int id) {
     queueArr[rear] = id;
 }
 
-
 int frontID() {
     if (isQueueEmpty())
         return -1;
@@ -46,7 +45,6 @@ int dequeueID() {
         front = (front + 1) % n;
     return id;
 }
-
 
 void removeFromQueue(int id) {
     int count = queueSize();
@@ -69,7 +67,6 @@ void displayQueue() {
     }
     cout << queueArr[rear] << endl;
 }
-
 
 void testQueue() {
     cout << "--- Queue test (FIFO) ---\n";

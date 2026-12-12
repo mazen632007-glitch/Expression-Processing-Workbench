@@ -6,7 +6,6 @@ int precedence(char op) {
     return 0;
 }
 
-
 bool isValidInfix(string infix) {
     if (infix.length() == 0 || infix.length() > STACK_SIZE)
         return false;
@@ -35,7 +34,6 @@ bool isValidInfix(string infix) {
     return !needNumber && isOpEmpty();
 }
 
-
 string infixToPostfix(string infix, bool showSteps) {
     string postfix = "";
     clearOpStack();
@@ -55,10 +53,10 @@ string infixToPostfix(string infix, bool showSteps) {
                 postfix += topOp();
                 popOp();
             }
-            popOp(); 
+            popOp();
             if (showSteps) cout << "pop ( | size " << opSize() << endl;
         }
-        else { 
+        else {
             while (!isOpEmpty() && precedence(topOp()) >= precedence(c)) {
                 if (showSteps) cout << "pop " << topOp() << " | size " << opSize() - 1 << endl;
                 postfix += topOp();
@@ -77,14 +75,13 @@ string infixToPostfix(string infix, bool showSteps) {
     return postfix;
 }
 
-
 bool evaluatePostfix(string postfix, int &result) {
     clearNumStack();
 
     for (int i = 0; i < (int)postfix.length(); i++) {
         char c = postfix[i];
         if (isdigit(c)) {
-            pushNum(c - '0'); 
+            pushNum(c - '0');
         } else {
             long long b = topNum(); popNum();
             long long a = topNum(); popNum();
@@ -108,7 +105,6 @@ bool evaluatePostfix(string postfix, int &result) {
     result = topNum();
     return true;
 }
-
 
 void testEvaluator() {
     cout << "--- Evaluator test ---\n";

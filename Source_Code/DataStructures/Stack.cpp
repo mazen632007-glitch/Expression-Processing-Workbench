@@ -1,9 +1,5 @@
 #include "Stack.h"
 
-<<<<<<< HEAD
-
-=======
->>>>>>> cca355a1a7b3006694953ea9bc77c1c24f4e5735
 char opStack[STACK_SIZE];
 int opTop = -1;
 
@@ -48,10 +44,6 @@ void clearOpStack() {
     opTop = -1;
 }
 
-<<<<<<< HEAD
-
-=======
->>>>>>> cca355a1a7b3006694953ea9bc77c1c24f4e5735
 int numStack[STACK_SIZE];
 int numTop = -1;
 
@@ -95,12 +87,7 @@ int topNum() {
 void clearNumStack() {
     numTop = -1;
 }
-<<<<<<< HEAD
 
-
-=======
-// Runs this part on its own (see RUN in main.cpp)
->>>>>>> cca355a1a7b3006694953ea9bc77c1c24f4e5735
 void testStack() {
     cout << "--- Stack test (LIFO) ---\n";
     clearOpStack();

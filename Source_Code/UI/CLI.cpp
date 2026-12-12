@@ -14,8 +14,6 @@ int toNumber(string text) {
     return number;
 }
 
-
-
 bool toSignedNumber(string text, int &value) {
     if (text.length() == 0 || text.length() > 11)
         return false;
@@ -29,7 +27,7 @@ bool toSignedNumber(string text, int &value) {
             return false;
     }
 
-    long long number = 0; 
+    long long number = 0;
     for (int i = start; i < (int)text.length(); i++) {
         if (!isdigit(text[i]))
             return false;
@@ -40,7 +38,6 @@ bool toSignedNumber(string text, int &value) {
     value = negative ? -(int)number : (int)number;
     return true;
 }
-
 
 string removeSpaces(string text) {
     string clean = "";
@@ -193,7 +190,6 @@ void handleLinearSearch(int id) {
         printRecord(p);
 }
 
-
 void handleSortAndSearch() {
     int count = 0;
     for (HistoryNode *t = historyHead; t != NULL; t = t->next)
@@ -216,7 +212,6 @@ void handleSortAndSearch() {
         }
     }
 
-    
     for (int i = 1; i < count; i++) {
         int keyResult = results[i];
         int keyId = ids[i];
@@ -269,8 +264,6 @@ void handleSortAndSearch() {
             cout << "ID " << ids[i] << " -> " << results[i] << endl;
     }
 }
-
-
 
 void runMenu() {
     string input;

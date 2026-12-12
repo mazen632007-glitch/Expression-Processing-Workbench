@@ -1,9 +1,6 @@
 #include "CLI.h"
 #include "Stack.h"
 
-
-
-
 const int RUN = 0;
 
 int main() {
