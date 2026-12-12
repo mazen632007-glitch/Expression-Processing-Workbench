@@ -98,8 +98,12 @@ void clearHistory() {
     }
     historyCount = 0;
 }
+<<<<<<< HEAD
 
 
+=======
+// Runs this part on its own (see RUN in main.cpp)
+>>>>>>> cca355a1a7b3006694953ea9bc77c1c24f4e5735
 void testLinkedList() {
     cout << "--- Linked List test ---\n";
     insertHistory(1, "1+2", "", 0);
