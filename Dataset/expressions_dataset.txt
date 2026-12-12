@@ -1,8 +1,0 @@
-# ID | Infix Expression | Expected Postfix | Expected Integer Result | Status
-10 | 2+3*4 | 234*+ | 14 | Done
-15 | 5/2 | 52/ | 2 | Done
-20 | (8+4)/2 | 84+2/ | 6 | Done
-25 | 9-3*2+1 | 932*-1+ | 4 | Done
-30 | 8/0 | 80/ | N/A | Failed (division by zero)
-35 | 7 | 7 | 7 | Done
-40 | (9-5)*(6/3) | 95-63/* | 8 | Done

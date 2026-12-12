@@ -1,55 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\FALL 2027\\Expression-Processing-Workbench\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{2F6AE351-1AE6-4220-B7E6-C337680ED040}|ExpressionWorkbench.vcxproj|D:\\FALL 2027\\Expression-Processing-Workbench\\Source_Code\\Logic\\Evaluator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{2F6AE351-1AE6-4220-B7E6-C337680ED040}|ExpressionWorkbench.vcxproj|solutionrelative:Source_Code\\Logic\\Evaluator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2F6AE351-1AE6-4220-B7E6-C337680ED040}|ExpressionWorkbench.vcxproj|D:\\FALL 2027\\Expression-Processing-Workbench\\Source_Code\\DataStructures\\BST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{2F6AE351-1AE6-4220-B7E6-C337680ED040}|ExpressionWorkbench.vcxproj|solutionrelative:Source_Code\\DataStructures\\BST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Evaluator.cpp",
-              "DocumentMoniker": "D:\\FALL 2027\\Expression-Processing-Workbench\\Source_Code\\Logic\\Evaluator.cpp",
-              "RelativeDocumentMoniker": "Source_Code\\Logic\\Evaluator.cpp",
-              "ToolTip": "D:\\FALL 2027\\Expression-Processing-Workbench\\Source_Code\\Logic\\Evaluator.cpp",
-              "RelativeToolTip": "Source_Code\\Logic\\Evaluator.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-12T11:48:10.753Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "BST.cpp",
-              "DocumentMoniker": "D:\\FALL 2027\\Expression-Processing-Workbench\\Source_Code\\DataStructures\\BST.cpp",
-              "RelativeDocumentMoniker": "Source_Code\\DataStructures\\BST.cpp",
-              "ToolTip": "D:\\FALL 2027\\Expression-Processing-Workbench\\Source_Code\\DataStructures\\BST.cpp",
-              "RelativeToolTip": "Source_Code\\DataStructures\\BST.cpp",
-              "ViewState": "AgIAAHkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-12T11:48:05.318Z",
-              "OwnerCaption": "%3"
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }
