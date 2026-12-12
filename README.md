@@ -28,25 +28,25 @@ The project file is configured for the **v145** C++ toolset. Install the matchin
 
 ## Source code layout
 
-- `Source_Code/main.cpp` â€” program entry point.
-- `Source_Code/DataStructures/` â€” manual fixed-array Stack, circular Queue, singly Linked List, and pointer-based BST implementations.
-- `Source_Code/Logic/` â€” infix validation, infix-to-postfix conversion, and integer postfix evaluation.
-- `Source_Code/UI/` â€” menu, record operations, structure integration, insertion sort, and binary search.
+- `Source_Code/main.cpp` program entry point.
+- `Source_Code/DataStructures/` manual fixed-array Stack, circular Queue, singly Linked List, and pointer-based BST implementations.
+- `Source_Code/Logic/` infix validation, infix-to-postfix conversion, and integer postfix evaluation.
+- `Source_Code/UI/` menu, record operations, structure integration, insertion sort, and binary search.
 
 ## Menu
 
-- `1` â€” Add expression
-- `2` â€” Process next
-- `3` â€” Search BST
-- `4` â€” Update
-- `5` â€” Delete
-- `6` â€” History
-- `7` â€” Queue
-- `8` â€” Inorder traversal
-- `9` â€” Preorder traversal
-- `10` â€” Linear search
-- `11` â€” Sort + binary search
-- `0` â€” Exit
+- `1` Add expression
+- `2` Process next
+- `3` Search BST
+- `4` Update
+- `5` Delete
+- `6` History
+- `7` Queue
+- `8` Inorder traversal
+- `9` Preorder traversal
+- `10` Linear search
+- `11` Sort + binary search
+- `0`  Exit
 
 ## Supported expressions and limitations
 
@@ -71,16 +71,14 @@ Run the test runner:
 Tests\run_tests.exe Build\x64\Debug\ExpressionWorkbench.exe
 ```
 
-The C++ runner executes the 53 console-driven test cases and writes results to `Tests/test_results.md`. No Python installation is required.
+The C++ runner executes the 53 console-driven test cases and writes results to `Tests/test_results.md`
 
 ## Project materials
 
 - `report/Project_Report.pdf` â€” report organized in the ten sections required by the CS212 project guide.
-- `report/Project_Documentation.md` â€” implementation-accurate technical documentation.
 - `Tests/` â€” C++ automated test runner, test inputs, test results, and testing report.
 - `Screenshots/` â€” current execution captures from the current source build.
 - `Dataset/` â€” sample inputs, expected walkthrough material, and execution transcripts.
-- `Individual_Submissions/` â€” individual text-file templates; each student must add the final shared project URL before uploading to eLearning. The registered practical section (6847, 7238) and Team Number (84) are prefilled.
 - `Reference/ExpressionWorkbench_TeamCode.cpp` â€” separate reference source copy; it is not included in the Visual Studio build. The canonical build source is under `Source_Code/`.
 
 
