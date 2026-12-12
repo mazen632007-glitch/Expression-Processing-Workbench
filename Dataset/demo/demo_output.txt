@@ -1,0 +1,119 @@
+
+========================================
+=== Expression Processing Workbench ===
+Records: 0 | Waiting: 0
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 1
+========================================
+ID (press Enter for automatic): 
+Infix (single-digit operands, spaces allowed): 2+3*4
+Added (ID: 1)
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 1 | Waiting: 1
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 1
+========================================
+ID (press Enter for automatic): 
+Infix (single-digit operands, spaces allowed): (8+4)/2
+Added (ID: 2)
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 2 | Waiting: 2
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 7
+========================================
+1 2
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 2 | Waiting: 2
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 2
+========================================
+Operator stack steps:
+push + | size 1
+push * | size 2
+pop * | size 1
+pop + | size 0
+ID 1 | 2+3*4 | Done | Postfix: 234*+ | Result: 14
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 2 | Waiting: 1
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 2
+========================================
+Operator stack steps:
+push ( | size 1
+push + | size 2
+pop + | size 1
+pop ( | size 0
+push / | size 1
+pop / | size 0
+ID 2 | (8+4)/2 | Done | Postfix: 84+2/ | Result: 6
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 2 | Waiting: 0
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 11
+========================================
+Sorted by result (insertion sort):
+ID 2 -> 6
+ID 1 -> 14
+Result to search (binary search): 6
+Found after 1 step(s):
+ID 2 -> 6
+========================================
+
+========================================
+=== Expression Processing Workbench ===
+Records: 2 | Waiting: 0
+1 Add expression       2 Process next       3 Search BST
+4 Update expression    5 Delete expression  6 History
+7 Queue                8 Inorder            9 Preorder
+10 Linear search       11 Sort + binary search
+0 Exit
+========================================
+Choice: 0
+========================================
+========================================
+Goodbye
