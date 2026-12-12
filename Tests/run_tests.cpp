@@ -91,8 +91,6 @@ struct ProcessResult {
     std::string error;
 };
 
-// Launch the console application directly through CreateProcessW. This avoids
-// cmd.exe quote parsing problems when the project path contains spaces.
 ProcessResult runApplication(const fs::path& exe, const fs::path& inputPath,
                              const fs::path& outputPath) {
     ProcessResult result;
